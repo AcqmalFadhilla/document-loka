@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -17,6 +18,7 @@
       --btn-bg: #1d1d1f;
       --btn-text: #ffffff;
     }
+
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0e0e10;
@@ -31,7 +33,11 @@
         --btn-text: #111113;
       }
     }
-    * { box-sizing: border-box; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", sans-serif;
@@ -41,10 +47,12 @@
       line-height: 1.72;
       -webkit-font-smoothing: antialiased;
     }
+
     header {
       border-bottom: 1px solid var(--border);
       background: var(--surface);
     }
+
     .nav-inner {
       max-width: 720px;
       margin: 0 auto;
@@ -55,6 +63,7 @@
       gap: 16px;
       flex-wrap: wrap;
     }
+
     .brand {
       display: inline-flex;
       align-items: center;
@@ -65,37 +74,47 @@
       color: var(--text);
       text-decoration: none;
     }
+
     .brand-dot {
       width: 7px;
       height: 7px;
       border-radius: 50%;
       background: var(--brand-dot);
     }
+
     nav {
       display: flex;
       gap: 20px;
       font-size: 0.9rem;
     }
+
     nav a {
       color: var(--text-muted);
       text-decoration: none;
       transition: color 0.15s ease;
     }
-    nav a:hover { color: var(--text); }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
     nav a.active {
       color: var(--text);
       font-weight: 600;
     }
+
     main {
       max-width: 720px;
       margin: 0 auto;
       padding: 48px 24px 72px;
     }
+
     .doc-header {
       margin-bottom: 32px;
       padding-bottom: 24px;
       border-bottom: 1px solid var(--border);
     }
+
     h1 {
       margin: 0 0 8px;
       font-size: 2rem;
@@ -104,11 +123,13 @@
       color: var(--text);
       line-height: 1.2;
     }
+
     .meta {
       margin: 0;
       color: var(--text-muted);
       font-size: 0.95rem;
     }
+
     .contact-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -121,16 +142,19 @@
       gap: 20px;
       flex-wrap: wrap;
     }
+
     .contact-card h2 {
       margin: 0 0 4px;
       font-size: 1.05rem;
       color: var(--text);
     }
+
     .contact-card p {
       margin: 0;
       font-size: 0.92rem;
       color: var(--text-muted);
     }
+
     .cta-btn {
       display: inline-block;
       background: var(--btn-bg);
@@ -142,7 +166,12 @@
       text-decoration: none;
       white-space: nowrap;
     }
-    .cta-btn:hover { opacity: 0.88; text-decoration: none; }
+
+    .cta-btn:hover {
+      opacity: 0.88;
+      text-decoration: none;
+    }
+
     h2.section-title {
       margin: 0 0 16px;
       font-size: 1.15rem;
@@ -150,13 +179,16 @@
       letter-spacing: -0.01em;
       color: var(--text);
     }
+
     .faq-list {
       border-top: 1px solid var(--border);
     }
+
     details {
       border-bottom: 1px solid var(--border);
       padding: 16px 0;
     }
+
     summary {
       list-style: none;
       cursor: pointer;
@@ -167,7 +199,11 @@
       justify-content: space-between;
       gap: 16px;
     }
-    summary::-webkit-details-marker { display: none; }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
     summary::after {
       content: "+";
       font-size: 1.2rem;
@@ -175,17 +211,26 @@
       color: var(--text-muted);
       flex-shrink: 0;
     }
-    details[open] summary::after { content: "−"; }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
     details p {
       margin: 10px 0 2px;
       font-size: 0.95rem;
       color: var(--text-body);
     }
+
     a {
       color: var(--link);
       text-decoration: none;
     }
-    a:hover { text-decoration: underline; }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
     footer {
       border-top: 1px solid var(--border);
       padding: 24px;
@@ -195,6 +240,7 @@
     }
   </style>
 </head>
+
 <body>
   <header>
     <div class="nav-inner">
@@ -213,13 +259,13 @@
       <p class="meta">Help, TestFlight feedback, and answers to common questions about Loka.</p>
     </div>
 
-    <!-- TODO: Ganti support@yourdomain.com dengan email support Anda sebelum deploy -->
+    <!-- TODO: Ganti acqmalfadhillalatief@gmail.com dengan email support Anda sebelum deploy -->
     <section class="contact-card" aria-label="Contact Support">
       <div>
         <h2>Need direct assistance?</h2>
         <p>Bug reports, TestFlight feedback, or purchase inquiries—we typically reply within 1–2 business days.</p>
       </div>
-      <a class="cta-btn" href="mailto:support@yourdomain.com">Email Support</a>
+      <a class="cta-btn" href="mailto:acqmalfadhillalatief@gmail.com">Email Support</a>
     </section>
 
     <h2 class="section-title">Frequently Asked Questions</h2>
@@ -227,21 +273,24 @@
       <details open>
         <summary>How do I restore my Loka Pro purchase?</summary>
         <p>
-          Open <strong>Profile &rarr; Loka Pro</strong> and tap <strong>Restore Purchases</strong> while signed in with the same Apple ID used for your original purchase.
+          Open <strong>Profile &rarr; Loka Pro</strong> and tap <strong>Restore Purchases</strong> while signed in with
+          the same Apple ID used for your original purchase.
         </p>
       </details>
 
       <details>
         <summary>Where are my photos, ambient audio, and stories stored?</summary>
         <p>
-          All memories are stored privately on your iPhone. Loka is local-first and does not upload your personal media or location history to external servers.
+          All memories are stored privately on your iPhone. Loka is local-first and does not upload your personal media
+          or location history to external servers.
         </p>
       </details>
 
       <details>
         <summary>Why does Loka ask for Location and Microphone access?</summary>
         <p>
-          Location groups your memories by place and displays them on your personal Map. Microphone records short ambient sound clips so you can relive the atmosphere of each moment in Relive Mode.
+          Location groups your memories by place and displays them on your personal Map. Microphone records short
+          ambient sound clips so you can relive the atmosphere of each moment in Relive Mode.
         </p>
       </details>
 
@@ -261,4 +310,5 @@
     <a href="./terms-of-use.html">Terms of Use</a>
   </footer>
 </body>
+
 </html>

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -17,6 +18,7 @@
       --brand-dot: #c9a227;
       --pill-bg: #f2f2f7;
     }
+
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0e0e10;
@@ -31,8 +33,15 @@
         --pill-bg: #222227;
       }
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", sans-serif;
@@ -42,10 +51,12 @@
       line-height: 1.72;
       -webkit-font-smoothing: antialiased;
     }
+
     header {
       border-bottom: 1px solid var(--border);
       background: var(--surface);
     }
+
     .nav-inner {
       max-width: 720px;
       margin: 0 auto;
@@ -56,6 +67,7 @@
       gap: 16px;
       flex-wrap: wrap;
     }
+
     .brand {
       display: inline-flex;
       align-items: center;
@@ -66,42 +78,53 @@
       color: var(--text);
       text-decoration: none;
     }
+
     .brand-dot {
       width: 7px;
       height: 7px;
       border-radius: 50%;
       background: var(--brand-dot);
     }
+
     nav {
       display: flex;
       gap: 20px;
       font-size: 0.9rem;
     }
+
     nav a {
       color: var(--text-muted);
       text-decoration: none;
       transition: color 0.15s ease;
     }
-    nav a:hover { color: var(--text); }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
     nav a.active {
       color: var(--text);
       font-weight: 600;
     }
+
     main {
       max-width: 720px;
       margin: 0 auto;
       padding: 48px 24px 72px;
     }
+
     .doc-header {
       margin-bottom: 32px;
       padding-bottom: 24px;
       border-bottom: 1px solid var(--border);
     }
+
     .lang-switch {
       display: inline-flex;
       gap: 8px;
       margin-bottom: 18px;
     }
+
     .lang-switch a {
       font-size: 0.82rem;
       font-weight: 500;
@@ -111,7 +134,11 @@
       border-radius: 999px;
       text-decoration: none;
     }
-    .lang-switch a:hover { color: var(--text); }
+
+    .lang-switch a:hover {
+      color: var(--text);
+    }
+
     h1 {
       margin: 0 0 8px;
       font-size: 2rem;
@@ -120,11 +147,13 @@
       color: var(--text);
       line-height: 1.2;
     }
+
     .meta {
       margin: 0;
       color: var(--text-muted);
       font-size: 0.9rem;
     }
+
     .summary-box {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -133,7 +162,11 @@
       margin: 24px 0 32px;
       font-size: 0.95rem;
     }
-    .summary-box strong { color: var(--text); }
+
+    .summary-box strong {
+      color: var(--text);
+    }
+
     h2 {
       margin: 32px 0 10px;
       font-size: 1.15rem;
@@ -141,23 +174,39 @@
       letter-spacing: -0.01em;
       color: var(--text);
     }
-    p { margin: 0 0 14px; }
+
+    p {
+      margin: 0 0 14px;
+    }
+
     ul {
       margin: 0 0 16px;
       padding-left: 20px;
     }
-    li { margin-bottom: 8px; }
-    li strong { color: var(--text); }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
     a {
       color: var(--link);
       text-decoration: none;
     }
-    a:hover { text-decoration: underline; }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
     hr {
       border: 0;
       border-top: 1px solid var(--border);
       margin: 48px 0;
     }
+
     footer {
       border-top: 1px solid var(--border);
       padding: 24px;
@@ -167,6 +216,7 @@
     }
   </style>
 </head>
+
 <body>
   <header>
     <div class="nav-inner">
@@ -190,22 +240,27 @@
     </div>
 
     <div class="summary-box">
-      <strong>In short:</strong> Loka is built to be 100% private and local-first. Your photos, videos, ambient audio clips, locations, and stories stay on your device. We do not collect, track, or sell your personal data.
+      <strong>In short:</strong> Loka is built to be 100% private and local-first. Your photos, videos, ambient audio
+      clips, locations, and stories stay on your device. We do not collect, track, or sell your personal data.
     </div>
 
     <h2>1. Data We Collect</h2>
     <p>
       We do not collect, transmit, sell, or store any of your personal data on external servers.
-      Loka does not require an account or login, and does not include third-party advertising or behavioral tracking SDKs.
+      Loka does not require an account or login, and does not include third-party advertising or behavioral tracking
+      SDKs.
     </p>
 
     <h2>2. On-Device Permissions</h2>
-    <p>Loka requests iOS system permissions strictly to deliver core camera and memory journal features locally on your device:</p>
+    <p>Loka requests iOS system permissions strictly to deliver core camera and memory journal features locally on your
+      device:</p>
     <ul>
       <li><strong>Camera:</strong> Captures photos, Live Photos, and videos with real-time film presets.</li>
       <li><strong>Microphone:</strong> Records short ambient audio clips paired with your photos and videos.</li>
-      <li><strong>Location (When In Use):</strong> Groups your captured memories by place and pins them on your personal Map. Coordinates and place names are stored only on your device.</li>
-      <li><strong>Photo Library (Add Only):</strong> Used solely when you choose to save exported share cards, photos, or videos to Apple Photos.</li>
+      <li><strong>Location (When In Use):</strong> Groups your captured memories by place and pins them on your personal
+        Map. Coordinates and place names are stored only on your device.</li>
+      <li><strong>Photo Library (Add Only):</strong> Used solely when you choose to save exported share cards, photos,
+        or videos to Apple Photos.</li>
     </ul>
     <p>
       All media, audio clips, location metadata, and written stories remain inside your device's local storage.
@@ -214,26 +269,30 @@
 
     <h2>3. In-App Purchases</h2>
     <p>
-      Loka offers an optional one-time purchase (<strong>Loka Pro</strong>) processed entirely by Apple through the App Store (StoreKit 2).
+      Loka offers an optional one-time purchase (<strong>Loka Pro</strong>) processed entirely by Apple through the App
+      Store (StoreKit 2).
       We do not receive or store your payment details, Apple ID, or billing information. Please review
-      <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a> for information on how Apple handles transactions.
+      <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a> for
+      information on how Apple handles transactions.
     </p>
 
     <h2>4. Children's Privacy</h2>
     <p>
-      Because Loka does not collect personal information from any user, we do not knowingly collect personal information from children under 13 (or the applicable minimum age in your jurisdiction).
+      Because Loka does not collect personal information from any user, we do not knowingly collect personal information
+      from children under 13 (or the applicable minimum age in your jurisdiction).
     </p>
 
     <h2>5. Changes to This Policy</h2>
     <p>
-      If optional cloud, account, or social features are introduced in future versions, we will update this Privacy Policy and our App Store Privacy disclosures before those features become available.
+      If optional cloud, account, or social features are introduced in future versions, we will update this Privacy
+      Policy and our App Store Privacy disclosures before those features become available.
     </p>
 
     <h2>6. Contact</h2>
-    <!-- TODO: Ganti support@yourdomain.com dengan email support Anda sebelum deploy -->
+    <!-- TODO: Ganti acqmalfadhillalatief@gmail.com dengan email support Anda sebelum deploy -->
     <p>
       If you have questions about this Privacy Policy, please contact us at
-      <a href="mailto:support@yourdomain.com">support@yourdomain.com</a>.
+      <a href="mailto:acqmalfadhillalatief@gmail.com">acqmalfadhillalatief@gmail.com</a>.
     </p>
 
     <hr />
@@ -244,7 +303,9 @@
     </div>
 
     <div class="summary-box">
-      <strong>Ringkasnya:</strong> Loka dirancang 100% privat dan lokal di perangkat (<em>local-first</em>). Semua foto, video, suara sekitar, lokasi, dan cerita tersimpan hanya di iPhone Anda. Kami tidak mengumpulkan, melacak, atau menjual data pribadi Anda.
+      <strong>Ringkasnya:</strong> Loka dirancang 100% privat dan lokal di perangkat (<em>local-first</em>). Semua foto,
+      video, suara sekitar, lokasi, dan cerita tersimpan hanya di iPhone Anda. Kami tidak mengumpulkan, melacak, atau
+      menjual data pribadi Anda.
     </div>
 
     <h2>1. Data yang Kami Kumpulkan</h2>
@@ -257,19 +318,22 @@
     <ul>
       <li><strong>Kamera:</strong> Mengambil foto, Live Photo, dan video dengan preset film secara langsung.</li>
       <li><strong>Mikrofon:</strong> Merekam potongan suara sekitar (ambient audio) yang menyertai momen Anda.</li>
-      <li><strong>Lokasi (Saat Aplikasi Digunakan):</strong> Mengelompokkan momen berdasarkan tempat dan menandainya di Peta pribadi Anda. Data lokasi hanya tersimpan di perangkat Anda.</li>
-      <li><strong>Galeri Foto (Tambah Saja):</strong> Hanya digunakan ketika Anda memilih menyimpan hasil ekspor kartu cerita, foto, atau video ke Apple Photos.</li>
+      <li><strong>Lokasi (Saat Aplikasi Digunakan):</strong> Mengelompokkan momen berdasarkan tempat dan menandainya di
+        Peta pribadi Anda. Data lokasi hanya tersimpan di perangkat Anda.</li>
+      <li><strong>Galeri Foto (Tambah Saja):</strong> Hanya digunakan ketika Anda memilih menyimpan hasil ekspor kartu
+        cerita, foto, atau video ke Apple Photos.</li>
     </ul>
 
     <h2>3. Pembelian Dalam Aplikasi</h2>
     <p>
-      Pembelian opsional <strong>Loka Pro</strong> diproses sepenuhnya oleh Apple App Store (StoreKit 2). Kami tidak pernah mengakses maupun menyimpan informasi kartu, Apple ID, atau data penagihan Anda.
+      Pembelian opsional <strong>Loka Pro</strong> diproses sepenuhnya oleh Apple App Store (StoreKit 2). Kami tidak
+      pernah mengakses maupun menyimpan informasi kartu, Apple ID, atau data penagihan Anda.
     </p>
 
     <h2>4. Kontak</h2>
     <p>
       Untuk pertanyaan mengenai privasi, hubungi kami di
-      <a href="mailto:support@yourdomain.com">support@yourdomain.com</a>.
+      <a href="mailto:acqmalfadhillalatief@gmail.com">acqmalfadhillalatief@gmail.com</a>.
     </p>
   </main>
 
@@ -277,4 +341,5 @@
     &copy; 2026 Loka. All rights reserved.
   </footer>
 </body>
+
 </html>
